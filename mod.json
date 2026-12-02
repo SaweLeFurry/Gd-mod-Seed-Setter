@@ -1,0 +1,27 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "yourname.seed_setter",
+	"name": "Seed Setter",
+	"developer": "yourname",
+	"description": "Sets the random trigger seed at the start of every attempt.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"seed": {
+			"type": "string",
+			"name": "Seed",
+			"description": "Whole number from -2147483648 to 4294967295.",
+			"default": "26119443"
+		}
+	}
+}
